@@ -1,4 +1,5 @@
-const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbxoncY9PWvekpUQ7SatSDvd-aV31Sg-dOyGFuJkAlytxD0Vni_dgGiIicjEKY-_yFdi/exec'
+const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwbWHUqaP8I_d6aySMw7_Av8_mQcmn1IK4Lzz8cWfI8FBHhfNQ_uh_fWYZbwAPdXt4H/exec'
+//                       https://script.google.com/macros/s/AKfycbwbWHUqaP8I_d6aySMw7_Av8_mQcmn1IK4Lzz8cWfI8FBHhfNQ_uh_fWYZbwAPdXt4H/exec
 const chemicalElements = {
   '氫': { english: 'Hydrogen', atomic: 1 },
   '氦': { english: 'Helium', atomic: 2 },
