@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>化學元素判斷遊戲</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>化學元素判斷遊戲</h1>
+    <p class="description">輸入化學元素的中文名稱，系統會自動查詢並顯示其英文名稱和原子序數。</p>
+
+    <section class="card">
+      <label for="elementName">化學元素中文名稱</label>
+      <input id="elementName" type="text" placeholder="例如：鐵、氧、氫、碳" />
+      <div class="button-row">
+        <button id="queryBtn" type="button">查詢元素資訊</button>
+      </div>
+
+      <label for="elementEnglish">元素英文名稱 (由系統填入)</label>
+      <input id="elementEnglish" type="text" placeholder="自動填入" readonly />
+
+      <label for="atomicNumber">原子序數 (由系統填入)</label>
+      <input id="atomicNumber" type="text" placeholder="自動填入" readonly />
+
+      <div class="result" id="resultMessage"></div>
+      <button id="submitBtn" type="button" class="submit-button">送出紀錄到 Google Sheet</button>
+    </section>
+
+    <section class="card history-card">
+      <h2>歷史紀錄</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>時間</th>
+            <th>元素中文</th>
+            <th>元素英文</th>
+            <th>原子序數</th>
+          </tr>
+        </thead>
+        <tbody id="historyList">
+          <tr><td colspan="4">尚未載入紀錄。</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card notes-card">
+      <h2>使用說明</h2>
+      <ol>
+        <li>輸入化學元素的中文名稱（例如：鐵、氧、碳）。</li>
+        <li>按「查詢元素資訊」，系統會自動填入英文名稱和原子序數。</li>
+        <li>按「送出紀錄到 Google Sheet」保存查詢結果。</li>
+        <li>若要啟用 Apps Script API，請依 README 裡的說明部署。</li>
+      </ol>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
